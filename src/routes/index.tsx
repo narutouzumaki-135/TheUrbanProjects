@@ -431,35 +431,35 @@ const mealItems: MealItem[] = [
     price: "2.5₹",
     name: "Roti",
     nutrition: ["150 kcal", "5g protein", "30g carbs"],
-    chip: "top-[29%] left-[0%]",
+    chip: "top-[38%] left-[0%]",
   },
   {
     key: "water",
     price: "3₹",
     name: "Water",
     nutrition: ["0 kcal", "Hydration", "Essential"],
-    chip: "top-[14%] right-[2%]",
+    chip: "top-[28%] right-[1%]",
   },
   {
     key: "rice",
     price: "5₹",
     name: "Rice",
     nutrition: ["200 kcal", "4g protein", "45g carbs"],
-    chip: "top-[53%] right-[-2%]",
+    chip: "top-[61%] right-[-4%]",
   },
   {
     key: "sabzi",
     price: "3₹",
     name: "Sabzi",
     nutrition: ["80 kcal", "3g protein", "6g fiber"],
-    chip: "bottom-[11%] left-[-3%]",
+    chip: "bottom-[3%] left-[-3%]",
   },
   {
     key: "chutney",
     price: "1₹",
     name: "Chutney",
     nutrition: ["25 kcal", "Vitamins", "Iron"],
-    chip: "bottom-[8%] left-[48%]",
+    chip: "bottom-[2%] left-[43%]",
   },
 ];
 
@@ -556,7 +556,7 @@ function TotalHeart() {
       whileInView={{ opacity: 1, scale: 1 }}
       viewport={{ once: true }}
       transition={{ duration: 0.5, ease: easeOut, delay: 0.9, type: "spring" }}
-      className="absolute -bottom-2 -right-2 h-24 w-24 [perspective:800px] sm:h-28 sm:w-28"
+      className="absolute -bottom-6 -right-2 h-24 w-24 [perspective:800px] sm:h-28 sm:w-28"
     >
       <div className="group relative h-full w-full cursor-pointer">
         <div className="relative h-full w-full transition-transform duration-[1300ms] ease-[cubic-bezier(0.22,1,0.36,1)] [transform-style:preserve-3d] [will-change:transform] group-hover:[transform:rotateY(180deg)_scale(1.04)]">
